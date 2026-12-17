@@ -1,6 +1,6 @@
-TP06:
+**TP06:**
 
-Etape1: Création du depot
+**Etape1**: Création du depot
 
 Le dépôt inventaire-legacy a été créé avec le script creer-depot.sh.
 
@@ -10,7 +10,7 @@ Hash du premier commit : 7a858c6ce4bf7979b87b80815f1b8b77416a4ec4
 
 
 
-Etape2:
+**Etape2:**
 
 Repérage du fichier .env contenant une clé API.
 
@@ -24,7 +24,7 @@ Création de AUDIT.md pour noter les problèmes constatés et les corrections à
 
 
 
-Etape3:
+**Etape3:**
 
 Installation de git-filter-repo.
 
@@ -40,7 +40,91 @@ Création de .env.example sans valeur confidentielle.
 
 
 
-Etape4:
+**Etape4**:
 
 Création du fichier **LICENSE** avec la licence MIT et **le copyright 2026 Ange et Fatoumata.**
+
+
+
+**Étape 5** :
+
+Publication du dépôt sur GitHub.
+
+Invitation du binôme comme collaborateur.
+
+Mise en place de la protection de la branche main avec une approbation obligatoire avant fusion.
+
+
+
+**Étape 6** :
+
+Création des issues pour les tâches restantes.
+
+Création du **milestone v1.0.0.**
+
+Création d'un tableau GitHub Projects avec les colonnes Todo, In Progress et Done.
+
+
+
+**Étape 7** :
+
+Création d'une branche nettoyage-fichiers et fusion de la PR après approbation.
+
+Création d'une branche documentation et d'une PR.
+
+Création d'une branche verification-panier et d'une PR.
+
+Création d'une branche resolution-conflit et d'une PR.
+
+Ajout du binôme comme reviewer pour les Pull Requests.
+
+
+
+
+
+**Étape 8** :
+
+Comparaison des branches arrondi et nouvelle-tva.
+
+Identification d'un conflit sur la méthode totalTtc().
+
+Décision de conserver une TVA **de 5,5 % avec un arrondi à deux décimales**.
+
+
+
+**Étape 9** :
+
+Fusion de la branche arrondi.
+
+Fusion de la branche nouvelle-tva.
+
+Résolution manuelle du conflit dans src/Panier.java.
+
+Le conflit a été résolu en conservant la TVA de 5,5 % et l'arrondi à deux décimales.
+
+Création du commit **c35d795** pour enregistrer la résolution.
+
+
+
+
+
+**Étape 10** :
+
+Création du fichier CHANGELOG.md.
+
+Préparation de la version v1.0.0.
+
+Préparation des notes de publication.
+
+Création du tag annoté v1.0.0 et de la release GitHub (à réaliser après la fusion des Pull Requests).
+
+
+
+**Étape 11** :
+
+Création du fichier rex-fatoumata.md.
+
+Rédaction du retour d'expérience sur les difficultés rencontrées et les compétences acquises.
+
+Création du fichier rex-ange.md par mon binôme.
 
