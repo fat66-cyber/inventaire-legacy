@@ -128,3 +128,10 @@ Rédaction du retour d'expérience sur les difficultés rencontrées et les comp
 
 Création du fichier rex-ange.md par mon binôme.
 
+**Vérification du panier**
+
+Le calcul du panier a été vérifié avec une TVA de 20 %.
+
+Pour 15,50 € HT, le total TTC obtenu est de 18,60 €.
+ 
+
