@@ -44,3 +44,11 @@ Etape4:
 
 Création du fichier **LICENSE** avec la licence MIT et **le copyright 2026 Ange et Fatoumata.**
 
+
+
+**Vérification du panier**
+
+Le calcul du panier a été vérifié avec une TVA de 20 %.
+
+Pour 15,50 € HT, le total TTC obtenu est de 18,60 €.
+
