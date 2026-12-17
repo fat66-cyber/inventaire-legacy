@@ -133,5 +133,35 @@ Création du fichier rex-ange.md par mon binôme.
 Le calcul du panier a été vérifié avec une TVA de 20 %.
 
 Pour 15,50 € HT, le total TTC obtenu est de 18,60 €.
- 
 
+ 
+Version 1.0.0
+
+Nouveautés
+Documentation du projet avec README.md et CONTRIBUTING.md.
+Ajout du fichier .env.example.
+Organisation du travail avec GitHub Issues, Pull Requests et Milestone.
+
+Améliorations
+Nettoyage des fichiers inutiles.
+Amélioration du calcul du panier.
+Application d'une TVA de 5,5 % avec un arrondi à deux décimales.
+
+Corrections
+Suppression du fichier .env de l'historique Git.
+Résolution du conflit entre les branches arrondi et nouvelle-tva.
+
+tag v1.0.0
+Tagger: Fatoumata LY <fly.bach2027@esaip.org>
+Date:   Thu Dec 17 22:29:06 2026 +0100
+
+Version 1.0.0
+
+commit 8dbfefb2c56eaaf69d9112d8abb56b1fe65121ff (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD)
+Merge: 783966d 98f7417
+Author: Fatoumata LY <fly.bach2027@esaip.org>
+Date:   Thu Dec 17 22:21:29 2026 +0100
+
+    Merge pull request #8 from fat66-cyber/resolution-conflit
+
+    Resolution conflit entre arrondi et nouvelle tva
