@@ -61,3 +61,5 @@ Les contributions sont les bienvenues. Consultez le fichier **CONTRIBUTING.md** 
 
 Ce projet est distribué sous **licence MIT**. Consultez le fichier LICENSE pour plus d'informations.
 
+Nous avons regroupé nos deux travaux dans un seul dépôt GitHub. Chaque travail est conservé dans une branche distincte afin de permettre leur consultation séparée : main pour Fatoumata et main-ange pour Ange.
+
